@@ -3,3 +3,9 @@ def create_txt_file(path):
     os.mkdirs(path,exist_ok=True)
     
     full_path = os.path.join(path,"file.txt")
+
+    try:
+        with open(full_path,"x") as f:
+            f.write("This is a python project for creating,updating and deleting files. \n")
+        
+    
