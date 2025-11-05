@@ -7,6 +7,8 @@ def create_txt_file(path):
     try:
         with open(full_path,"x") as f:
             f.write("This is a python project for creating,updating and deleting files. \n")
+        
+        print(f"File created successfully at: {full_path}")
     
     except FileExistsError:
         print("File already exists!")
