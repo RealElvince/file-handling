@@ -16,7 +16,6 @@ def create_txt_file(path):
     except FileNotFoundError:
         print("The directory 'data' is not found!")
 
-    
-    
+create_txt_file("C:\Users\elvin\Desktop\Projects\file_handling\data")
         
     
