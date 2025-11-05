@@ -10,5 +10,8 @@ def create_txt_file(path):
     
     except FileExistsError:
         print("File already exists!")
+    
+    except FileNotFoundError:
+        print("The directory 'data' is not found!")
         
     
