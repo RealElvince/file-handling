@@ -33,3 +33,9 @@ texts = [
     "File Handling in awesome."
 ]
 
+csv_files = [
+    ["Constituency","Amount_Allocated"],
+    ["Soy",9_000_000],
+    ["Ugenya",10_000_000],
+    ["Ugunja",8_800_000]
+]
