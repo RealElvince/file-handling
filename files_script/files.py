@@ -12,7 +12,9 @@ class FileHandler:
         for text in self.data:
             with open(self.path,"a") as f:
                 f.write(text)
+        print("Txt file created successfully!")
 
     def create_csv_files(self):
         with open(self.path,"a") as f:
-            writer
+            writer = csv.writer(self.data)
+        print("CSV file created successfully!")
