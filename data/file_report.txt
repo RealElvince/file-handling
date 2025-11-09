@@ -1,0 +1,5 @@
+This is file handling in python.
+This is a nice project.
+File Handling in awesome.This is file handling in python.
+This is a nice project.
+File Handling in awesome.

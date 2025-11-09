@@ -17,7 +17,8 @@ class FileHandler:
 
     def create_csv_files(self):
         with open(self.path,"a") as f:
-            writer = csv.writer(self.data)
+            writer = csv.writer(f)
+            writer.writerows(self.data)
         print("CSV file created successfully!")
 
     def create_json_files(self):
