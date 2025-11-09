@@ -50,8 +50,9 @@ json_files = {
 
 file_obj_txt = FileHandler(r"C:\Users\elvin\Desktop\Projects\file_handling\data\file_report.txt",texts)
 file_obj_csv = FileHandler(r"C:\Users\elvin\Desktop\Projects\file_handling\data\loans.csv",csv_files)
-file_obj_txt = FileHandler(r"C:\Users\elvin\Desktop\Projects\file_handling\data\details.json",json_files)
+file_obj_json = FileHandler(r"C:\Users\elvin\Desktop\Projects\file_handling\data\details.json",json_files)
 
 
 file_obj_txt.create_txt_files()
 file_obj_csv.create_csv_files()
+file_obj_json.create_json_files()
