@@ -54,3 +54,4 @@ file_obj_txt = FileHandler(r"C:\Users\elvin\Desktop\Projects\file_handling\data\
 
 
 file_obj_txt.create_txt_files()
+file_obj_csv.create_csv_files()
