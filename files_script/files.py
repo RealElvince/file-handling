@@ -5,3 +5,9 @@ class FileHandler:
         self.path = path
         self.data = data
         os.makedirs(os.path.dirname(self.path),exist_ok=True)
+
+    
+    def create_txt_files(self):
+        for text in self.data:
+            with open(self.path,"a") as f:
+                f.write(text)
