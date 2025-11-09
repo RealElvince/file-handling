@@ -25,3 +25,11 @@ class FileHandler:
             json.dump(self.data,f,indent=4)
         
         print("JSON file created successfully!")
+
+
+texts = [
+    "This is file handling in python.\n",
+    "This is a nice project.\n",
+    "File Handling in awesome."
+]
+
