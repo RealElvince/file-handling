@@ -39,3 +39,10 @@ csv_files = [
     ["Ugenya",10_000_000],
     ["Ugunja",8_800_000]
 ]
+
+json_files = {
+    "Name":"Elvis Oduor",
+    "Age" : 23,
+    "Role":"Data Engineer",
+    "Salery":1_000_000
+}
