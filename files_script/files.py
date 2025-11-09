@@ -46,3 +46,6 @@ json_files = {
     "Role":"Data Engineer",
     "Salery":1_000_000
 }
+
+
+fileobj = FileHandler(r"")
