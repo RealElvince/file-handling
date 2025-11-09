@@ -1,5 +1,6 @@
 import os
 import csv
+import json
 
 class FileHandler:
     def __init__(self,path,data):
@@ -21,6 +22,6 @@ class FileHandler:
 
     def create_json_files(self):
         with open(self.path,"a") as f:
-            json.dump(f,self.data,indent=4)
+            json.dump(self.data,f,indent=4)
         
         print("JSON file created successfully!")
