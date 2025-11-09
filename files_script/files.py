@@ -11,3 +11,7 @@ class FileHandler:
         for text in self.data:
             with open(self.path,"a") as f:
                 f.write(text)
+
+    def create_csv_files(self):
+        with open(self.path,"a") as f:
+            writer
