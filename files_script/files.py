@@ -48,4 +48,4 @@ json_files = {
 }
 
 
-fileobj = FileHandler(r"")
+file_obj_txt = FileHandler(r"C:\Users\elvin\Desktop\Projects\file_handling\data\file_report.txt",texts)
